@@ -52,7 +52,7 @@ The following list includes online preprints and manuscripts currently in prepar
 - <a href="https://arxiv.org/abs/2507.16705#:~:text=Given%20a%20probability%20measure%20on,%22testing%20the%20variety%20hypothesis%22" target="_blank">
      Testing the Variety Hypothesis (arXiv:2507.16705)</a>, <em>with A. Lerario, M. Scolamiero, and P. Roos Hoefgeest </em>(July 2025).
 - <a href="https://arxiv.org/abs/2610.12288" target="_blank"> Testing Algebraic Complete Intersections.(arXiv:2610.12288)</a>(October 2026).
-- Fast Sampling of Implicit Manifolds from Equations. <em>(In preparation)</em>.
+- Sampling Implicit Manifolds from Equations. <em>(In preparation)</em>.
 - Testing Algebraic Complete Intersections: Algorithmic Implementation and Numerical Experiments. <em>(In preparation)</em>.
 
 
