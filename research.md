@@ -58,8 +58,7 @@ The following list includes online preprints and manuscripts currently in prepar
 
 # PhD Thesis
 
-- <a href="/files/PhD-Thesis-Alessandro-Tamai.pdf" target="_blank">
-  Real Algebraic Geometry in Manifold Learning</a>, Ph.D. thesis, SISSA, 2026.
+- [Real Algebraic Geometry in Manifold Learning](/assets/Ph.D.%20Thesis-Alessandro%20Tamai.pdf), Ph.D. thesis, SISSA, 2026.
   Supervisor: Prof. Antonio Lerario.
   
 
