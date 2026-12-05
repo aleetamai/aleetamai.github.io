@@ -56,7 +56,7 @@ The following list includes online preprints and manuscripts currently in prepar
 - Testing Algebraic Complete Intersections: Algorithmic Implementation and Numerical Experiments. <em>(In preparation)</em>.
 
 
-# PhD Thesis
+# Ph.D. Thesis
 
 - [Real Algebraic Geometry in Manifold Learning](/assets/Ph.D.%20Thesis-Alessandro%20Tamai.pdf), Ph.D. thesis, SISSA, 2026.
   Supervisor: Prof. Antonio Lerario.
